@@ -1,37 +1,50 @@
 import { useEffect, useState } from "react";
-import { getProductos } from "../Mock/AsyncService";
 
 import ItemList from "./ItemList";
 import { useParams } from "react-router-dom";
+import LoaderComponent from "./LoaderComponent";
+
+import { collection, getDocs, where, query, addDoc } from "firebase/firestore";
+import { db } from "../service/firebase";
 
 const ItemListContainer = (props) => {
   const [data, setData] = useState([]);
   const { type } = useParams();
+  const [loader, setLoader] = useState(false);
 
   useEffect(() => {
-    console.log(getProductos());
-    getProductos()
+    setLoader(true);
+
+    const productsCollection = type
+      ? query(collection(db, "productos"), where("category", "==", type))
+      : collection(db, "productos");
+
+    getDocs(productsCollection)
       .then((res) => {
-        if (type) {
-          setData(res.filter((prod) => prod.category === type));
-        } else {
-          setData(res);
-        }
+        const list = res.docs.map((doc) => {
+          console.log(res.docs);
+          return {
+            id: doc.id,
+            ...doc.data(),
+          };
+        });
+        setData(list);
       })
-      .catch((error) => console.log(error));
+      .catch((error) => console.log(error))
+      .finally(() => setLoader(false));
   }, [type]);
 
-  console.log(data, "estado");
-
   return (
-    <div style={{ backgroundColor: "white" }}>
-      <h1 className="text-success">{props.saludo}</h1>
-      {/*data.map((prod) => (
-        <p key={prod.id}>{prod.name}</p>
-      ))*/}
-
-      <ItemList data={data} />
-    </div>
+    <>
+      {loader ? (
+        <LoaderComponent />
+      ) : (
+        <div style={{ backgroundColor: "white" }}>
+          <h1 className="text-success">{props.saludo}</h1>
+          <ItemList data={data} />
+        </div>
+      )}
+    </>
   );
 };
 

@@ -1,0 +1,40 @@
+.iTemD2 {
+  display: "flex";
+  justify-content: "space-around";
+  align-items: "center";
+  flex-wrap: "wrap";
+  width: 150px;
+  font-size: 12px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-left: 600px;
+}
+
+.Check1 {
+  margin-right: 950px;
+  margin-bottom: 140px;
+}
+
+.Check2 {
+  margin-top: 80px;
+  margin-left: 30px;
+}
+
+.Check3 {
+  margin-top: 20px;
+  margin-left: 30px;
+  font-size: larger;
+}
+
+.Check4 {
+  margin-right: 850px;
+}
+
+.Check5 {
+  margin-top: 40px;
+  font-size: 30px;
+}
+
+.Check6 {
+  color: red;
+}

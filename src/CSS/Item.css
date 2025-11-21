@@ -3,20 +3,25 @@
   justify-content: space-around;
   align-items: center;
   flex-wrap: wrap;
-  width: 18rem;
-  font-size: 12px;
-  margin: 20px;
+  width: 14rem;
+  font-size: 10px;
+  margin: 40px;
 }
 
 .iTem2 {
-  height: 150px;
-  width: 150px;
+  height: 240px;
+  width: 180px;
 }
+
 .iTem3 {
+  text-align: center;
+}
+
+.iTem4 {
   display: flex;
   margin-left: 70px;
 }
-.iTem4 {
+.iTem5 {
   display: flex;
   margin-left: 75px;
   color: purple;

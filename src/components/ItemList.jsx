@@ -1,16 +1,10 @@
 import React from "react";
 import Item from "../components/Item";
+import "../CSS/ItemList.css";
 
 const ItemList = ({ data }) => {
   return (
-    <div
-      style={{
-        display: "flex",
-        justifyContent: "space-around",
-        alignItems: "center",
-        flexWrap: "wrap",
-      }}
-    >
+    <div className="ItemL">
       {data.map((prod) => (
         <Item key={prod.id} prod={prod} />
       ))}

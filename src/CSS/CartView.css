@@ -1,0 +1,58 @@
+.CartV1 {
+  margin-top: 30px;
+  margin-bottom: 30px;
+  font-size: 40px;
+  font-family: "arial";
+}
+
+.CartV2 {
+  margin: 20px;
+}
+
+.CartV3 {
+  margin-left: 30px;
+  width: 60px;
+}
+
+.CartV4 {
+  margin-left: 130px;
+}
+
+.CartV5 {
+  margin-left: 60px;
+}
+
+.CartV6 {
+  margin-left: 60px;
+}
+
+.CartV7 {
+  margin-left: 60px;
+}
+
+.CartV8 {
+  margin-top: 120px;
+}
+
+.CartV9 {
+  margin-top: 30px;
+}
+
+.CartV10 {
+  margin-left: 650px;
+  background-color: green;
+  margin-top: 100px;
+  color: white;
+  border-radius: 6px;
+}
+
+.CartV11 {
+  display: flex;
+  margin-left: 1185px;
+  margin-top: -52px;
+  padding: 15px;
+  background-color: blue;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+}

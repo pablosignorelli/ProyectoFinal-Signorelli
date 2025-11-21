@@ -1,16 +1,25 @@
-# React + Vite
+# Coder Flex Proyecto Final Signorelli.🎓
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# El objetivo de este proyecto fue crear una Simple Page Aplicación de e-commerce, como trabajo final del curso React JS de CoderHouse.
 
-Currently, two official plugins are available:
+![Presentación](/public/ImagenWeb.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Instación de la APP.🔧
 
-## React Compiler
+1. Se deberá como primer paso clonar el repositorio.
+2. Una vez que lo clonamos y lo guardamos dentro de nuestra unidad C:\ .
+3. Debemos ejecutarlo por medio de un editor de fuente gratuito, en nuestro caso empleamos Visual Studio Code.
+4. Se deberá instalar las dependencias con el comando "npm install".
+5. Para poder ejecutar nuestro proyecto desde nuestra PC de manera local, por medio de la terminal debemos ejecutar el siguiente comando "npm run dev".
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Librerias que se han empleado.📒
 
-## Expanding the ESLint configuration
+-[Firebase](): Fue empleado como base de datos, en remplazo del empleo de Backend. -[React Router Dom](): Se utilizó para poder generar los diferentes link y enlaces de navegación dentro de la aplicación. -[React Bootstrap](): Se empleo como alternativa a los estilos de CSS.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Empleo de Contexto.
+
+-[CartContext](): Se utilizó CartContext como contexto global de la App, sin necesidad del pasaje de props por componentes intermedios.
+
+### Desarrollado.
+
+Propietario del sitio Pablo Signorelli.
